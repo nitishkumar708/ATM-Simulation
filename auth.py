@@ -1,6 +1,6 @@
 
-CORRECT_PIN = "1234"
-MAX_ATTEMPTS = 3
+CORRECT_PIN = "2546860"
+MAX_ATTEMPTS = 10
 
 def authenticate():
     print("\n" + "=" * 35)
