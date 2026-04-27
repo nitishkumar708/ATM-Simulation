@@ -1,7 +1,7 @@
 # 🏧 ATM Simulation - Python Project
 
-A simple ATM machine simulation built in Python with a modular file structure.
-Each functionality is separated into its own file for clean, readable code.
+A simple ATM machine simulation built in Python.
+
 
 ---
 
@@ -24,7 +24,7 @@ ATM-Simulation/
 
 ## ✅ Features
 
-- 🔐 PIN Authentication (3 attempts before block)
+- 🔐 PIN Authentication (10 attempts before block)
 - 💰 Display Balance
 - 💸 Withdraw Money (multiples of 100 only)
 - 💵 Deposit Money (max Rs. 1,00,000 per transaction)
@@ -39,7 +39,7 @@ ATM-Simulation/
 python main.py
 ```
 
-> Default PIN is `1234`  
+> Default PIN is `2546860`  
 > Starting Balance is Rs. 10,000
 
 ---
@@ -58,4 +58,4 @@ python main.py
 
 **Nitish Kumar**  
 AI/ML Student | CGC University, Mohali  
-YouTube: [Nitish MindX](https://youtube.com/@NitishMindX)
+
